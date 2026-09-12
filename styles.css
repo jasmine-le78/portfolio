@@ -310,6 +310,25 @@ h3 {
   border-color: rgba(255, 255, 255, 0.38);
 }
 
+.tag-list-ink li {
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.panel-dark > p:not(.section-label) {
+  max-width: 36rem;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 1.05rem;
+}
+
+.panel .button {
+  margin-top: 32px;
+}
+
+.timeline-content .button {
+  margin-top: 22px;
+}
+
 .strength-list {
   margin: 55px 0 0;
   border-top: 1px solid var(--line);
